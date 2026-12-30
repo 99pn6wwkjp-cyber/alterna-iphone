@@ -1,0 +1,279 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1000000000000000000A001 /* AlternaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000B001 /* AlternaApp.swift */; };
+		A1000000000000000000A002 /* Archivio.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000B002 /* Archivio.swift */; };
+		A1000000000000000000A003 /* Componenti.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000B003 /* Componenti.swift */; };
+		A1000000000000000000A004 /* ContenutoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000B004 /* ContenutoView.swift */; };
+		A1000000000000000000A005 /* Coordinatore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000B005 /* Coordinatore.swift */; };
+		A1000000000000000000A006 /* Editor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000B006 /* Editor.swift */; };
+		A1000000000000000000A007 /* Notifiche.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000B007 /* Notifiche.swift */; };
+		A1000000000000000000A008 /* ScheduleLogic.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000B008 /* ScheduleLogic.swift */; };
+		A1000000000000000000A009 /* Tema.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000B009 /* Tema.swift */; };
+		A1000000000000000000A00A /* AlarmKitMotore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000B00A /* AlarmKitMotore.swift */; };
+		A1000000000000000000A00B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000B00B /* Assets.xcassets */; };
+		A1000000000000000000A00C /* alterna_primo.caf in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000B00C /* alterna_primo.caf */; };
+		A1000000000000000000A00D /* alterna_secondo.caf in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000B00D /* alterna_secondo.caf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A1000000000000000000B001 /* AlternaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlternaApp.swift; sourceTree = "<group>"; };
+		A1000000000000000000B002 /* Archivio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Archivio.swift; sourceTree = "<group>"; };
+		A1000000000000000000B003 /* Componenti.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Componenti.swift; sourceTree = "<group>"; };
+		A1000000000000000000B004 /* ContenutoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContenutoView.swift; sourceTree = "<group>"; };
+		A1000000000000000000B005 /* Coordinatore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coordinatore.swift; sourceTree = "<group>"; };
+		A1000000000000000000B006 /* Editor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Editor.swift; sourceTree = "<group>"; };
+		A1000000000000000000B007 /* Notifiche.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notifiche.swift; sourceTree = "<group>"; };
+		A1000000000000000000B008 /* ScheduleLogic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleLogic.swift; sourceTree = "<group>"; };
+		A1000000000000000000B009 /* Tema.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tema.swift; sourceTree = "<group>"; };
+		A1000000000000000000B00A /* AlarmKitMotore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmKitMotore.swift; sourceTree = "<group>"; };
+		A1000000000000000000B00B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A1000000000000000000B00C /* alterna_primo.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = alterna_primo.caf; sourceTree = "<group>"; };
+		A1000000000000000000B00D /* alterna_secondo.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = alterna_secondo.caf; sourceTree = "<group>"; };
+		A1000000000000000000B00E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A1000000000000000000B00F /* Alterna.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Alterna.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A1000000000000000000C001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A1000000000000000000D001 = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000D002 /* Alterna */,
+				A1000000000000000000D003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1000000000000000000D002 /* Alterna */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000B001 /* AlternaApp.swift */,
+				A1000000000000000000B005 /* Coordinatore.swift */,
+				A1000000000000000000B002 /* Archivio.swift */,
+				A1000000000000000000B008 /* ScheduleLogic.swift */,
+				A1000000000000000000B007 /* Notifiche.swift */,
+				A1000000000000000000B00A /* AlarmKitMotore.swift */,
+				A1000000000000000000B004 /* ContenutoView.swift */,
+				A1000000000000000000B003 /* Componenti.swift */,
+				A1000000000000000000B006 /* Editor.swift */,
+				A1000000000000000000B009 /* Tema.swift */,
+				A1000000000000000000B00B /* Assets.xcassets */,
+				A1000000000000000000B00C /* alterna_primo.caf */,
+				A1000000000000000000B00D /* alterna_secondo.caf */,
+				A1000000000000000000B00E /* Info.plist */,
+			);
+			path = Alterna;
+			sourceTree = "<group>";
+		};
+		A1000000000000000000D003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000B00F /* Alterna.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1000000000000000000E001 /* Alterna */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1000000000000000000F003 /* Build configuration list for PBXNativeTarget "Alterna" */;
+			buildPhases = (
+				A1000000000000000000C002 /* Sources */,
+				A1000000000000000000C001 /* Frameworks */,
+				A1000000000000000000C003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Alterna;
+			productName = Alterna;
+			productReference = A1000000000000000000B00F /* Alterna.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1000000000000000000E002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A1000000000000000000E001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A1000000000000000000F001 /* Build configuration list for PBXProject "Alterna" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = it;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				it,
+				Base,
+			);
+			mainGroup = A1000000000000000000D001;
+			productRefGroup = A1000000000000000000D003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1000000000000000000E001 /* Alterna */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1000000000000000000C003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000000000000000000A00B /* Assets.xcassets in Resources */,
+				A1000000000000000000A00C /* alterna_primo.caf in Resources */,
+				A1000000000000000000A00D /* alterna_secondo.caf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1000000000000000000C002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000000000000000000A001 /* AlternaApp.swift in Sources */,
+				A1000000000000000000A002 /* Archivio.swift in Sources */,
+				A1000000000000000000A003 /* Componenti.swift in Sources */,
+				A1000000000000000000A004 /* ContenutoView.swift in Sources */,
+				A1000000000000000000A005 /* Coordinatore.swift in Sources */,
+				A1000000000000000000A006 /* Editor.swift in Sources */,
+				A1000000000000000000A007 /* Notifiche.swift in Sources */,
+				A1000000000000000000A008 /* ScheduleLogic.swift in Sources */,
+				A1000000000000000000A009 /* Tema.swift in Sources */,
+				A1000000000000000000A00A /* AlarmKitMotore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A1000000000000000000F101 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A1000000000000000000F102 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A1000000000000000000F103 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Alterna/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.alterna;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A1000000000000000000F104 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Alterna/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.alterna;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1000000000000000000F001 /* Build configuration list for PBXProject "Alterna" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000000000000000000F101 /* Debug */,
+				A1000000000000000000F102 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1000000000000000000F003 /* Build configuration list for PBXNativeTarget "Alterna" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000000000000000000F103 /* Debug */,
+				A1000000000000000000F104 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1000000000000000000E002 /* Project object */;
+}
