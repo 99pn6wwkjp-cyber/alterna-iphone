@@ -58,7 +58,7 @@ struct CellaGiorno: View {
                     .font(.body.weight(.semibold).monospacedDigit())
                     .frame(width: 32, height: 32)
                     .background(oggi ? Tema.inchiostro(turno) : Color.clear)
-                    .foregroundColor(oggi ? Tema.colore(turno) : nil)
+                    .foregroundColor(oggi ? Tema.colore(turno) : Color.primary)
                     .clipShape(Circle())
                 Circle()
                     .fill(suona ? Color.primary.opacity(nelMese ? 1 : 1) : Color.clear)
